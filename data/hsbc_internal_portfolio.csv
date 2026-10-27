@@ -1,0 +1,44 @@
+card_product,merchant_name,merchant_name_zh,category,conflict_level,description,source_verified
+HSBC_RED_INCUMBENT,Sushiro,None,Dining,INCUMBENT_AUDIT,"8% RewardCash on the first HK$1,250 spent each calendar month",LIVE_FIRECRAWL_EXTRACTION
+HSBC_RED_INCUMBENT,TamJai SamGor,譚仔三哥,Dining,INCUMBENT_AUDIT,"8% RewardCash on the first HK$1,250 spent each calendar month",LIVE_FIRECRAWL_EXTRACTION
+HSBC_RED_INCUMBENT,TamJai Yunnan,譚仔雲南,Dining,INCUMBENT_AUDIT,"8% RewardCash on the first HK$1,250 spent each calendar month",LIVE_FIRECRAWL_EXTRACTION
+HSBC_RED_INCUMBENT,Bakehouse,None,Bakery,INCUMBENT_AUDIT,"8% RewardCash on the first HK$1,250 spent each calendar month",LIVE_FIRECRAWL_EXTRACTION
+HSBC_RED_INCUMBENT,Decathlon,迪卡儂,Retail,INCUMBENT_AUDIT,"8% RewardCash on the first HK$1,250 spent each calendar month",LIVE_FIRECRAWL_EXTRACTION
+HSBC_RED_INCUMBENT,NAMCO,None,Entertainment,INCUMBENT_AUDIT,"8% RewardCash on the first HK$1,250 spent each calendar month",LIVE_FIRECRAWL_EXTRACTION
+HSBC_RED_INCUMBENT,TAITO STATION,None,Entertainment,INCUMBENT_AUDIT,"8% RewardCash on the first HK$1,250 spent each calendar month",LIVE_FIRECRAWL_EXTRACTION
+HSBC_RED_INCUMBENT,Sephora,None,Beauty,INCUMBENT_AUDIT,"8% RewardCash on the first HK$1,250 spent each calendar month",LIVE_FIRECRAWL_EXTRACTION
+HSBC_RED_INCUMBENT,@cosme STORE,None,Beauty,INCUMBENT_AUDIT,"8% RewardCash on the first HK$1,250 spent each calendar month",LIVE_FIRECRAWL_EXTRACTION
+HSBC_RED_INCUMBENT,@cosme HONG KONG,None,Beauty,INCUMBENT_AUDIT,"8% RewardCash on the first HK$1,250 spent each calendar month",LIVE_FIRECRAWL_EXTRACTION
+HSBC_RED_INCUMBENT,3COINS,None,Retail,INCUMBENT_AUDIT,"8% RewardCash on the first HK$1,250 spent each calendar month",LIVE_FIRECRAWL_EXTRACTION
+HSBC_RED_INCUMBENT,FamilyMart,全家便利商店,Retail,INCUMBENT_AUDIT,"8% RewardCash on the first HK$1,250 spent each calendar month in Japan",LIVE_FIRECRAWL_EXTRACTION
+HSBC_RED_INCUMBENT,Suica,suica,Transportation,INCUMBENT_AUDIT,8% RewardCash when topped up with Apple Pay,LIVE_FIRECRAWL_EXTRACTION
+HSBC_RED_INCUMBENT,OLIVE YOUNG,OLIVE YOUNG,Beauty,INCUMBENT_AUDIT,"8% RewardCash on the first HK$1,250 spent each calendar month in South Korea",LIVE_FIRECRAWL_EXTRACTION
+HSBC_RED_INCUMBENT,Mobile Tmoney,Mobile Tmoney,Transportation,INCUMBENT_AUDIT,"8% RewardCash on the first HK$1,250 spent each calendar month in South Korea",LIVE_FIRECRAWL_EXTRACTION
+HSBC_RED_INCUMBENT,MacDonald's,麥當勞,Fast Food,INCUMBENT_AUDIT,Receive up to $30 in RewardCash each month when you spend HK$30 or above in a single transaction.,LIVE_FIRECRAWL_EXTRACTION
+HSBC_EASY,PARKnSHOP,None,Supermarket,HARD_BLOCK,"8% off a single transaction of HKD100 or above at physical stores or HKD800 or above at eShop on Member Day (2nd, 12th, 22nd of every month)",LIVE_FIRECRAWL_EXTRACTION
+HSBC_EASY,Watsons,None,Pharmacy,HARD_BLOCK,"8% off a single transaction of HKD400 or above on Member Day (8th, 18th, 28th of every month)",LIVE_FIRECRAWL_EXTRACTION
+HSBC_EASY,Fortress,None,Electronics Store,HARD_BLOCK,"5% off on a single transaction of HKD2,000 or above on Member Day (10th of January, May, August, or December)",LIVE_FIRECRAWL_EXTRACTION
+HSBC_EASY,Watson's Wine,None,Retail,HARD_BLOCK,"8% off on regular-priced still wine/sake with a single transaction of HKD2,000 or above on Member Day (5th of January, April, July, or October)",LIVE_FIRECRAWL_EXTRACTION
+HSBC_EVERYMILE,Cathay Pacific,None,Aviation,HARD_BLOCK,HK$2 per mile,LIVE_FIRECRAWL_EXTRACTION
+HSBC_EVERYMILE,HK Express,None,Aviation,HARD_BLOCK,HK$2 per mile,LIVE_FIRECRAWL_EXTRACTION
+HSBC_EVERYMILE,Starbucks,星巴克,Coffee Shops,HARD_BLOCK,HK$2 per mile,LIVE_FIRECRAWL_EXTRACTION
+HSBC_EVERYMILE,Shell,壳牌,Fuel Stations,HARD_BLOCK,HK$2 per mile,LIVE_FIRECRAWL_EXTRACTION
+HSBC_EVERYMILE,Klook,None,Travel Platforms,HARD_BLOCK,HK$2 per mile,LIVE_FIRECRAWL_EXTRACTION
+HSBC_EVERYMILE,Agoda,None,Travel Platforms,HARD_BLOCK,HK$2 per mile,LIVE_FIRECRAWL_EXTRACTION
+HSBC_VISA_SIGNATURE,Hyatt Regency Hotel Tsim Sha Tsui,None,Dining,SOFT_VS_POOL,"15% off when you dine at Cafe, Hugo's, and the Chinese Restaurant",LIVE_FIRECRAWL_EXTRACTION
+HSBC_VISA_SIGNATURE,Lai Sun Dining,None,Dining,SOFT_VS_POOL,15% off the total bill at designated restaurants,LIVE_FIRECRAWL_EXTRACTION
+HSBC_VISA_SIGNATURE,Kanesaka Hong Kong,None,Dining,SOFT_VS_POOL,,LIVE_FIRECRAWL_EXTRACTION
+HSBC_VISA_SIGNATURE,Plaisance by Mauro Colagreco,None,Dining,SOFT_VS_POOL,,LIVE_FIRECRAWL_EXTRACTION
+HSBC_VISA_SIGNATURE,Mosu Hong Kong,None,Dining,SOFT_VS_POOL,,LIVE_FIRECRAWL_EXTRACTION
+HSBC_VISA_SIGNATURE,Yakitori YAMATO – Hong Kong,None,Dining,SOFT_VS_POOL,,LIVE_FIRECRAWL_EXTRACTION
+HSBC_VISA_SIGNATURE,Prohibition Grill house & Cocktail bar,None,Dining,SOFT_VS_POOL,,LIVE_FIRECRAWL_EXTRACTION
+HSBC_VISA_SIGNATURE,CIAK,None,Dining,SOFT_VS_POOL,,LIVE_FIRECRAWL_EXTRACTION
+HSBC_VISA_SIGNATURE,Chiu Tang,None,Dining,SOFT_VS_POOL,,LIVE_FIRECRAWL_EXTRACTION
+HSBC_VISA_SIGNATURE,Canton Bistro,None,Dining,SOFT_VS_POOL,,LIVE_FIRECRAWL_EXTRACTION
+HSBC_VISA_SIGNATURE,Beefbar,None,Dining,SOFT_VS_POOL,,LIVE_FIRECRAWL_EXTRACTION
+HSBC_VISA_SIGNATURE,AKATSUKI Izakaya,None,Dining,SOFT_VS_POOL,,LIVE_FIRECRAWL_EXTRACTION
+HSBC_VISA_SIGNATURE,Emperor Cinemas,None,Entertainment,SOFT_VS_POOL,"Buy 1 and get 1 free on regular-priced 2D movie tickets or popcorn, 10% off regular-priced 3D movie tickets from Mondays to Thursdays, 20% off regular-priced 2D movie tickets on weekends",LIVE_FIRECRAWL_EXTRACTION
+HSBC_PREMIER,Mandarin Oriental,None,Dining,HARD_BLOCK,"Up to $4,000 in RewardCash and HKD3,600 in e-Gift Cards when you pay your HSBC Life premium.",LIVE_FIRECRAWL_EXTRACTION
+HSBC_PREMIER,Michelin-starred restaurants,None,Dining,HARD_BLOCK,Buy-1-get-1-free set lunch or dinner at selected Michelin-starred restaurants.,LIVE_FIRECRAWL_EXTRACTION
+HSBC_PREMIER,Trip.com,None,Travel,HARD_BLOCK,Up to 12% off bookings; up to HKD350 off flight ticket purchases.,LIVE_FIRECRAWL_EXTRACTION
+HSBC_PREMIER,Flight Delay Pass,None,Travel,HARD_BLOCK,Complimentary access to designated airport lounges if flight delay is over 120 minutes.,LIVE_FIRECRAWL_EXTRACTION

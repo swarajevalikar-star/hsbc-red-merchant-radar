@@ -1,0 +1,41 @@
+merchant_name,merchant_name_local,country_code,country_name,category,ubiquity_tier_score,hk_search_baseline,s_affinity_score,aov_band_hkd,strategic_importance,s_momentum_score,s_balanced_score
+Don Quijote (Japan),ドン・キホーテ,JP,Japan,Discount Hypermarket,100.0,95.0,97.5,"$500-$3,000",Core duty-free destination for HK tourists; late-night shopping volume.,80.28,90.61
+Matsumoto Kiyoshi (Japan),マツモトキヨシ,JP,Japan,Drugstore & Cosmetics,100.0,80.0,90.0,"$300-$1,500",Everyday health/beauty essentials; high transaction frequency.,79.81,85.92
+Sundrug,サンドラッグ,JP,Japan,Drugstore & Healthcare,100.0,70.0,85.0,"$300-$1,200",Known for competitive pricing on medicine and supplements among HK travelers.,69.78,78.91
+Bic Camera,ビックカメラ,JP,Japan,Consumer Electronics & Duty Free,70.0,85.0,77.5,"$1,000-$8,000",High-ticket hardware purchases; major battleground for cardholder coupons.,82.81,79.62
+Tokyo Banana (Selected Outlets),東京ばな奈,JP,Japan,Souvenir & Confectionery,70.0,80.0,75.0,$150-$600,Default airport/station gift purchase prior to departing Japan.,72.94,74.18
+Yodobashi Camera,ヨドバシカメラ,JP,Japan,Consumer Electronics,70.0,75.0,72.5,"$1,000-$8,000","Key destination for gaming, cameras, and consumer tech.",75.28,73.61
+Isetan Shinjuku,伊勢丹新宿店,JP,Japan,Prestige Department Store,70.0,75.0,72.5,"$2,000-$20,000",Flagship fashion/cosmetics revenue driver with high luxury spend density.,79.97,75.49
+Matsuya Ginza,松屋銀座,JP,Japan,Department Store,70.0,65.0,67.5,"$1,500-$15,000",Prestige luxury department store in Tokyo; affluent cardholder capture.,67.01,67.3
+Hands (Tokyu Hands),ハンズ,JP,Japan,Lifestyle & Stationery,70.0,60.0,65.0,"$200-$1,000","Specialty lifestyle goods, DIY, stationery, and travel accessories.",79.04,70.62
+Alpen TOKYO,アルペントーキョー,JP,Japan,Outdoor & Sporting Goods,40.0,70.0,55.0,"$800-$5,000","Massive multi-story ski, trail, and outdoor flagship visited by HK active travelers.",76.39,63.56
+Olive Young,올리브영,KR,South Korea,Cosmetics & Skincare,100.0,95.0,97.5,"$300-$2,000",Primary retail spend anchor in Korea for HK visitors; high basket volume.,86.12,92.95
+Daiso (Korea),다이소,KR,South Korea,Value Retailing & Mart,100.0,70.0,85.0,$100-$500,Viral budget cosmetic lines driving extreme daily footfall.,74.6,80.84
+EMart,이마트,KR,South Korea,Hypermarket Mart,100.0,65.0,82.5,"$400-$2,000","Bulk packaged food, snacks, and Korean grocery souvenirs.",64.8,75.42
+Shinsegae Department Store,신세계백화점,KR,South Korea,Luxury Department Store,70.0,75.0,72.5,"$1,500-$15,000",Major duty-free and luxury flagship destination in Myeongdong and Gangnam.,75.88,73.85
+Lotte Duty Free,롯데면세점,KR,South Korea,Duty Free Retailing,70.0,70.0,70.0,"$1,000-$10,000",High-volume cosmetic and luxury travel retail hub.,73.06,71.22
+The Hyundai Seoul,더현대 서울,KR,South Korea,Modern Lifestyle Mall,40.0,90.0,65.0,"$800-$6,000",Top experiential shopping destination in Seoul for Gen Z and Millennials.,84.4,72.76
+Gentle Monster Flagship,젠틀몬스터,KR,South Korea,Eyewear & Designer,40.0,85.0,62.5,"$1,800-$3,500",Strong brand affinity among HK trendsetters; high-margin physical store purchases.,82.93,70.67
+Tamburins,탬버린즈,KR,South Korea,Fragrance & Lifestyle,40.0,80.0,60.0,"$400-$1,800",Cult fragrance brand with high gift basket conversion.,62.83,61.13
+Musinsa Standard,무신사 스탠다드,KR,South Korea,Apparel & Fast Fashion,40.0,75.0,57.5,"$300-$1,500","Rapidly growing K-fashion destination in Hongdae, Seongsu, and Gangnam.",72.95,63.68
+Ader Error,아더에러,KR,South Korea,Streetwear & Designer,40.0,65.0,52.5,"$1,000-$4,000",Niche designer streetwear with strong youth demographic appeal.,67.44,58.48
+Big C Supercenter,บิ๊กซี,TH,Thailand,Hypermarket & Souvenirs,100.0,95.0,97.5,"$300-$1,800",The default souvenir and snack haul mart (Ratchadamri flagship).,91.73,95.19
+Lotus's (Thailand),โลตัส,TH,Thailand,Hypermarket Mart,100.0,65.0,82.5,"$250-$1,200",Large national hypermarket network with wide geographical reach.,62.16,74.36
+CentralWorld,เซ็นทรัลเวิลด์,TH,Thailand,Lifestyle Megamall,70.0,85.0,77.5,"$500-$5,000",Massive lifestyle mall complex with broad food and retail options.,80.33,78.63
+Let's Relax Spa,เล็ทส์ รีแลกซ์ สปา,TH,Thailand,Wellness & Massage Chain,70.0,80.0,75.0,"$300-$1,500",Well-known boutique spa chain with consistent cross-branch card acceptance.,65.67,71.27
+Gourmet Market,กูร์เมต์ มาร์เก็ต,TH,Thailand,Premium Supermarket,70.0,75.0,72.5,"$300-$1,500",Affluent grocery purchases inside Siam Paragon and EmQuartier.,74.4,73.26
+Eveandboy,อีฟแอนด์บอย,TH,Thailand,Beauty & Multi-brand Cosmetics,70.0,70.0,70.0,"$200-$1,000",Fast-growing Thai beauty retailer attracting significant youth tourism spend.,75.55,72.22
+Siam Paragon,สยามพารากอน,TH,Thailand,Luxury Megamall,40.0,90.0,65.0,"$800-$15,000",Centerpiece of Bangkok retail with high tourist credit volume.,75.47,69.19
+ICONSIAM,ไอคอนสยาม,TH,Thailand,Riverside Megamall & SookSiam,40.0,90.0,65.0,"$400-$6,000",Major tourist magnet combining indoor floating market with luxury wings.,63.13,64.25
+EmQuartier / EmSphere,เอ็มควอเทียร์,TH,Thailand,Modern Lifestyle Hub,40.0,80.0,60.0,"$600-$6,000",Prime shopping district in Sukhumvit catering to trendy international spenders.,62.67,61.07
+Karmakamet,คาโมคาเมท,TH,Thailand,Aromatherapy & Lifestyle,40.0,75.0,57.5,"$400-$1,800",Prestige aromatic and home fragrance brand favored by HK visitors.,83.26,67.8
+Carrefour (Taiwan),家樂福,TW,Taiwan,Hypermarket & Souvenirs,100.0,85.0,92.5,"$300-$1,500",The primary retail mart in Ximending for packaged food and souvenirs.,71.84,84.24
+POYA,寶雅,TW,Taiwan,Beauty & Daily Mart,100.0,70.0,85.0,$200-$800,Widespread local beauty and lifestyle drugstore network.,63.65,76.46
+Cosmed,康是美,TW,Taiwan,Pharmacy & Skincare,100.0,65.0,82.5,$150-$700,Ubiquitous drugstore presence throughout Taiwan.,69.48,77.29
+Eslite Spectrum,誠品生活,TW,Taiwan,Bookstore & Cultural Mall,70.0,85.0,77.5,"$300-$2,000",Major cultural retail anchor with strong lifestyle appeal to HK travelers.,75.28,76.61
+Shin Kong Mitsukoshi,新光三越,TW,Taiwan,Department Store,70.0,80.0,75.0,"$800-$5,000","Leading department store chain across Taipei, Taichung, and Tainan.",70.63,73.25
+Sugar & Spice,糖村,TW,Taiwan,Confectionery Souvenirs,70.0,75.0,72.5,$200-$800,Top-tier French nougat gift purchases.,75.89,73.86
+SOGO (Taiwan),遠東SOGO,TW,Taiwan,Department Store,70.0,70.0,70.0,"$800-$6,000",Established retail hub in central Taipei transit nodes (Zhongxiao Fuxing).,83.05,75.22
+Breeze Center,微風廣場,TW,Taiwan,Luxury Shopping Mall,70.0,65.0,67.5,"$1,000-$10,000",Luxury fashion and gourmet food halls in Taipei's Xinyi district.,81.21,72.98
+Chia Te Bakery,佳德糕餅,TW,Taiwan,Confectionery & Bakery,40.0,90.0,65.0,"$300-$1,200",Iconic pineapple cake bakery with high volume from HK tourists.,81.72,71.69
+Far Eastern Department Store,遠東百貨,TW,Taiwan,Department Store,70.0,60.0,65.0,"$600-$4,000",Major regional retail presence including Xinyi A13.,75.43,69.17

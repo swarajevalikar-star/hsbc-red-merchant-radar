@@ -1,0 +1,22 @@
+merchant_name,merchant_name_zh,category,subtype,district,price_band,approx_bookmarks,branch_count_est,s_affinity_score
+Bakehouse,烘焙屋,Dining & Daily F&B,Bakery/Cafe,Central,Below $50,12000,5,31.33
+Sushiro,壽司郎,Dining & Daily F&B,Japanese,Causeway Bay,$51-$100,30000,8,66.33
+Haidilao,海底撈,Dining & Daily F&B,Hotpot,TST,$101-$200,45000,10,86.67
+Hashtag B,,Dining & Daily F&B,Fast Casual,Mong Kok,Below $50,25000,6,53.5
+% Arabica,%阿拉比卡,Dining & Daily F&B,Cafe,Central,$51-$100,15000,4,33.17
+Shake Shack,搖搖漢堡,Dining & Daily F&B,Fast Casual,Causeway Bay,$101-$200,50000,6,76.0
+Torikizoku,鳥貴族,Dining & Daily F&B,Japanese,Mong Kok,Below $50,18000,5,40.33
+TamJai,譚仔三哥米線,Dining & Daily F&B,Fast Casual,Central,$51-$100,35000,12,84.5
+Dazzling Cafe,炫彩咖啡,Dining & Daily F&B,Cafe,Causeway Bay,$51-$100,40000,3,68.0
+The Matcha Tokyo,東京抹茶,Dining & Daily F&B,Cafe,TST,Below $50,23000,2,39.83
+Genki Sushi,元氣壽司,Dining & Daily F&B,Japanese,Mong Kok,$51-$100,30000,9,69.0
+M Sushi,,Dining & Daily F&B,Japanese,Central,$101-$200,22000,2,38.33
+Matchali,抹茶里,Dining & Daily F&B,Cafe,Central,$51-$100,1500,3,10.25
+Cupping Room,咖啡杯房,Dining & Daily F&B,Cafe,Sheung Wan,$51-$100,2000,5,16.33
+Fineprint,細印,Dining & Daily F&B,Cafe,Central,$51-$100,1200,4,12.47
+Tai Cheong Bakery,泰昌餅家,Dining & Daily F&B,Bakery,Central,Below $50,3000,6,20.5
+Kam Wah Cafe,金華冰廳,Dining & Daily F&B,Local Cha Chaan Teng,Mong Kok,$51-$100,2500,2,9.08
+Australia Dairy Company,澳洲牛奶公司,Dining & Daily F&B,Local Cha Chaan Teng,Jordan,$51-$100,4000,1,8.67
+Yat Lok Roast Goose,一樂烧鹅,Dining & Daily F&B,Local,Central,$51-$100,3500,1,7.92
+Sing Heung Yuen,勝香園,Dining & Daily F&B,Local Cha Chaan Teng,Central,$51-$100,2200,1,5.97
+Gyu-Kaku,牛角燒肉,Dining & Daily F&B,Japanese,Multiple Locations,$101-$200,1600,5,15.73
